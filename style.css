@@ -1,0 +1,20 @@
+nav{
+    justify-content: space-around;
+    display: flex;
+    background-color: rgb(148, 168, 223);
+}
+li{
+    display: flex;
+    font-size: 20px;
+}
+   section{
+    height: 90vh;
+    background-size: cover;
+    display: grid;
+    place-items: center;
+background-image: url(https://thumbs.dreamstime.com/b/celebrate-teacher-appreciation-week-delicious-food-deals-including-juicy-burgers-fries-enjoy-special-featuring-380008133.jpg);
+}
+h1{
+    color: rgb(231, 99, 121);
+    font-size: 64px;
+}
