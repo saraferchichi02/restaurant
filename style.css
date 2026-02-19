@@ -1,20 +1,20 @@
 nav{
     justify-content: space-around;
     display: flex;
-    background-color: rgb(148, 168, 223);
+    background-color: rgba(223, 113, 66, 0.79);
 }
 li{
     display: flex;
     font-size: 20px;
 }
-   section{
+   .affiche{
     height: 90vh;
     background-size: cover;
     display: grid;
     place-items: center;
-background-image: url(https://thumbs.dreamstime.com/b/celebrate-teacher-appreciation-week-delicious-food-deals-including-juicy-burgers-fries-enjoy-special-featuring-380008133.jpg);
-}
-h1{
-    color: rgb(231, 99, 121);
+background-image: url(https://i.pinimg.com/736x/1c/38/ea/1c38ea250907fbf306cc14cbf73a18ca.jpg);
+ color: rgb(141, 0, 23);
     font-size: 64px;
+    font-family: initial;
 }
+
